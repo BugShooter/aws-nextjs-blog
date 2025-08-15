@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Like from "./Like";
+import styles from "../../page.module.css";
 
 export default async function Post({ params }: { params: { id: string } }) {
     const { id } = params;
@@ -14,11 +15,11 @@ export default async function Post({ params }: { params: { id: string } }) {
 
 
     return (
-        <div>
+        <main className={styles.main}>
             <h1>{post.title}</h1>
             <p>{post.body}</p>
-            {user && (<p>{user.name}</p>)}
+            {user && (<p>by {user.name}</p>)}
             <Like postId={id} />
-        </div>
+        </main>
     );
 }

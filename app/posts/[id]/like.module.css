@@ -1,0 +1,13 @@
+.like {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.like button {
+    background-color: #33AA55;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 16px;
+    cursor: pointer;
+}
